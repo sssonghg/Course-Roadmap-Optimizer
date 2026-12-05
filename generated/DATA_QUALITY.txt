@@ -1,0 +1,5 @@
+V13: 2025/2026 general academic routes; route B accepts one 1-credit DAI research topic; group is NOT real registration code.
+Academic routes=2; active course groups=43; research group counts as one and is not in any module.
+Credits unknown=0, conflicting=0; curriculum records=84; offerings history=652; equivalences=52; pathways=4.
+Route-subject pairs=84; historical offering observations=202.
+Historical offerings 2023..2026 do not guarantee future availability. Graduation validation is MAJOR_ONLY, not registrar certification.

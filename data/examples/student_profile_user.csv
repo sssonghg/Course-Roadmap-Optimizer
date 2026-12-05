@@ -1,0 +1,2 @@
+﻿student_id,entry_year,current_grade,transferred_to_computer_ai,program_type,major_scope,remaining_major_credits,module_priority_ids,metric_priority_order,plan_start_year,plan_start_term,plan_semester_count,max_major_credits_per_term,pathway_option,verification_status,notes
+USER_001,2025,3,not_applicable,general,single_major,24,7;9;10,RGTO,2027,1,4,18,A,user_edit_example,fill completed courses too

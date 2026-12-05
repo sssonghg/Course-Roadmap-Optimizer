@@ -1,0 +1,44 @@
+﻿course_code,course_name,module_id,module_name,classification,source
+CSC2001,기초프로그래밍,1,프로그래밍,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2002,심화프로그래밍,1,프로그래밍,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2003,객체지향프로그래밍,1,프로그래밍,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2004,어드벤처디자인,,,REQUIRED_OR_SPECIAL_NO_MODULE,2025/2026 curriculum & special group policy
+CSC2005,시스템소프트웨어,9,시스템소프트웨어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2006,프로그래밍언어론,2,프로그래밍언어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2007,자료구조,3,자료구조및알고리즘,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2008,알고리즘,3,자료구조및알고리즘,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2009,인공지능수학,14,인공지능심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2010,게임프로그래밍,16,게임심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC2011,컴퓨터구성,6,컴퓨터구조,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4001,운영체제,9,시스템소프트웨어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4002,컴퓨터그래픽스,8,비주얼컴퓨팅,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4003,디지털영상처리,13,비주얼컴퓨팅심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4004,공개SW프로젝트,,,REQUIRED_OR_SPECIAL_NO_MODULE,2025/2026 curriculum & special group policy
+CSC4005,임베디드시스템,9,시스템소프트웨어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4006,게임엔진프로그래밍,16,게임심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4007,디지털신호처리,13,비주얼컴퓨팅심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4008,다변량및시계열데이터분석,14,인공지능심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4009,데이터베이스,4,데이터베이스,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4010,소프트웨어공학,1,프로그래밍,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4011,인간컴퓨터상호작용,8,비주얼컴퓨팅,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4012,인공지능,7,인공지능,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4013,컴퓨터구조,6,컴퓨터구조,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4014,형식언어,2,프로그래밍언어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4015,컴파일러,2,프로그래밍언어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4016,컴퓨터네트워크,5,네트워크,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4017,병렬처리,9,시스템소프트웨어,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4018,종합설계1,,,REQUIRED_OR_SPECIAL_NO_MODULE,2025/2026 curriculum & special group policy
+CSC4019,종합설계2,,,REQUIRED_OR_SPECIAL_NO_MODULE,2025/2026 curriculum & special group policy
+CSC4020,데이터베이스설계,4,데이터베이스,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4021,데이터통신입문,5,네트워크,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4022,머신러닝,7,인공지능,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4023,딥러닝입문,7,인공지능,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4024,컴퓨터보안,10,컴퓨터보안,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4025,가상현실,11,가상현실,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4026,컴퓨터비전입문,12,컴퓨터비전,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4027,자연어처리개론,14,인공지능심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4028,시큐어코딩,15,컴퓨터보안심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4029,웹서비스보안,15,컴퓨터보안심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4030,암호학과네트워크보안,10,컴퓨터보안,OFFICIAL_MODULE,2025/2026 module-track guide table
+CSC4031,양자컴퓨팅,15,컴퓨터보안심화,OFFICIAL_MODULE,2025/2026 module-track guide table
+SPECIAL_RESEARCH,개별연구,,,REQUIRED_OR_SPECIAL_NO_MODULE,2025/2026 curriculum & special group policy

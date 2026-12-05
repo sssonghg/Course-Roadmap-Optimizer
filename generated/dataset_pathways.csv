@@ -1,0 +1,5 @@
+﻿route_index,path_group,option_id,must_complete,ordering,validation_status
+0,"capstone_completion","A","CSC4018;CSC4019","CSC4018_before_CSC4019","verified"
+0,"capstone_completion","B","CSC4018;DAI0000","특별 순서 규정 별도 확인","verified_option;research_credit_eligibility_review"
+1,"capstone_completion","A","CSC4018;CSC4019","CSC4018_before_CSC4019","verified"
+1,"capstone_completion","B","CSC4018;DAI0000","특별 순서 규정 별도 확인","verified_option;research_credit_eligibility_review"

@@ -1,0 +1,133 @@
+﻿year,term,original_DAI_code,topic_title,course_credits,source_sections,source_rows,basis
+2025,1,DAI3069,개별연구(CSC 스마트 노인 돌봄을 위한 행동 및 상황인지 기술 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3072,개별연구(CSC 다중 센서를 활용한 스마트미러기반 사용자 인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3074,개별연구(CSC 음성데이터를 통한 감정인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3075,개별연구(CSC 동형암호 활용 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3076,개별연구(CSC Privacy Enhacing Technology 심화 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3082,개별연구(차세대 Memristive Synapse Device 제작 및 특성 분석),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3087,개별연구(CSC 유전체 데이터 분석 및 결과 해석),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3088,개별연구(CSC 다양한 관점에서의 보건영양데이터 분석 및 결과 도출),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3089,개별연구(CSC제목과 이미지 쌍들로부터 이를 요약하는 제목과 이미지 생성),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3091,개별연구(CSC VR 기기를 활용한 스마트 시스템 설계),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3092,개별연구(CSC AI Chip Board을 활용한 응용시스템 설계),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3094,개별연구(CSC LiDAR센서를 활용한 주변 지도 생성 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3095,개별연구(CSC 응용 서비스를 위한 상용화된 SDK기반의 드론 프로그래밍),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3103,개별연구(CSC 웹기반 시큐어코딩 교육을 위한 보안약점 시나리오 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3105,개별연구(CSC 메타버스내 범죄자 회피 및 증거 기록을 위한 방안 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3106,개별연구(CSC 게임엔진을 활용한 딥러닝 분석용 데이터 생성 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3118,개별연구(CSC 공간전사체의 대조학습 기반 조직 이미지의 구획 구분 모델),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3130,개별연구(CSC딥러닝모델을 적용한 에지노드에서의위험감지및예측성능분석),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3135,개별연구(CSC 특정 사무 프로세스 자동화를 위한 UI/UX 개선 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3146,개별연구(CSC LMM 기반 음악 서비스 연구2),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3147,개별연구(CSC LMM 기반 가상 시뮬레이션/게임 서비스 연구2),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3149,개별연구(반도체소자 전송 특성 평가),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3150,개별연구(CSC 인공지능기반 유전체빅데이터분석 및 약물후보추천기법 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3151,개별연구(CSC 3차원 스캐닝 로봇 개발2),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3152,개별연구(CSC 로봇 Fleet Management System 개발2),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3153,개별연구(CSC 컴퓨터 비전 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3154,개별연구(CSC LLM 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3155,개별연구(CSC LMM 기반 무인시스템 연구2),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3156,개별연구(CSC 딥러닝 기반 생성 모델의 문화적 인식 향상 방법론 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3157,개별연구(CSC 이미지 생성모델의 스케치 표현력 향상을 위한 데이터셋 구축 및 검증 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3158,개별연구(CSC 정서 케어를 위한 감정 데이터 처리 및 분석 ),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3159,개별연구(CSC 행동 기반 악성코드 탐지 딥러닝 모델 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3160,개별연구(CSC 실제 위치 기반 대량의 데이터 처리를 위한 경로탐색 효율화 방안 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3161,개별연구(CSC 사진 데이터 및 그 태그를 통한 메타데이터 추출 및 검색 기법 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,1,DAI3163,개별연구(반도체산업동향이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2025,1,DAI3164,개별연구(반도체공통요소기술의이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2025,2,DAI3001,개별연구(CS 제목과 이미지 쌍들로부터 이를 요약하는 제목과 이미지 생성),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3066,개별연구(CSC의학지식그래프기반의약물-질병관계예측을통한약물재창출연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3072,개별연구(CSC 다중 센서를 활용한 스마트미러기반 사용자 인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3073,개별연구(CSC아래를 내려다보는 영상내 다수 사람과 움직이는물체인식연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3074,개별연구(CSC 음성데이터를 통한 감정인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3075,개별연구(CSC 동형암호 활용 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3118,개별연구(CSC 공간전사체의 대조학습 기반 조직 이미지의 구획 구분 모델),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3130,개별연구(CSC딥러닝모델을 적용한 에지노드에서의위험감지및예측성능분석),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3137,개별연구(CSC 타겟질병의발병확률 예측알고리즘을적용한 어플리케이션제작),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3149,개별연구(반도체소자 전송 특성 평가),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3150,개별연구(CSC 인공지능기반 유전체빅데이터분석 및 약물후보추천기법 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3163,개별연구(반도체산업동향이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2025,2,DAI3164,개별연구(반도체공통요소기술의이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2025,2,DAI3171,개별연구(CSC 시스템 접근제어 정책의 AI 기반 동적 적용 2025-2),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3172,개별연구(CSC화합물의 역합성 경로 예측 인공지능 모델 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3173,개별연구(CSC eBPF을 활용한 운영체제 분석 및 최적화 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3174,개별연구(CSC 딥러닝을 이용한 스토리지 성능 개선 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3175,개별연구(CSC 현장실습-모바일 로봇 인공지능 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3176,개별연구(CSC 현장실습-영상 기반의 3차원 환경 인식 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3177,개별연구(CSC 현장실습-지능형 사물인터넷 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3178,개별연구(CSC AI 기반 인간 행동 인지 방법 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3181,개별연구(CSC 순찰경로 최적화 알고리즘 연구 1),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3182,개별연구(CSC 단백질 기능 예측 모델 개발 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3183,개별연구(CSC 집중 상태 분석을 위한 모델 개발 연구 1),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3184,개별연구(CSC 이글아이뷰 시스템 설계/연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3185,개별연구(CSC 로봇을 활용한 작업계획 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3186,개별연구(CSC 격자구조 영상에서 격자 기본 단위 인식 및 응용 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3187,개별연구(CSC 딥러닝을이용한 CCTV영상에서의 이상행위자분석및예측기법연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3188,개별연구(CSC AI모델 보안 강화 방법 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3189,개별연구(CSC 클라우드 권한 부여 문제 해결 연구),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3190,개별연구(CSC 지능형 융합보안서비스 시뮬레이터 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3191,개별연구(산화물 기반 뉴로모픽 시냅스 소자 제작 및 특성 분석),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3192,개별연구(SK하이닉스 반도체커리큘럼),1.0,1,1,2025_2026_actual_offering_history
+2025,2,DAI3193,개별연구(CSC 행동 기반 악성코드 탐지 딥러닝 모델 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3001,개별연구(CS 제목과 이미지 쌍들로부터 이를 요약하는 제목과 이미지 생성),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3066,개별연구(CSC의학지식그래프기반의약물-질병관계예측을통한약물재창출연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3072,개별연구(CSC 다중 센서를 활용한 스마트미러기반 사용자 인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3074,개별연구(CSC 음성데이터를 통한 감정인식 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3075,개별연구(CSC 동형암호 활용 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3076,개별연구(CSC Privacy Enhacing Technology 심화 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3078,개별연구(CSC특정 사무프로세스 자동화를 위한 주요모듈 및 UI/UX개선연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3105,개별연구(CSC 메타버스내 범죄자 회피 및 증거 기록을 위한 방안 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3130,개별연구(CSC딥러닝모델을 적용한 에지노드에서의위험감지및예측성능분석),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3145,개별연구(CSC LMM 기반 무인시스템 연구1),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3149,개별연구(반도체소자 전송 특성 평가),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3162,개별연구(센서시스템에 활용 가능한 Deep learning 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3163,개별연구(반도체산업동향이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2026,1,DAI3164,개별연구(반도체공통요소기술의이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2026,1,DAI3175,개별연구(CSC 현장실습-모바일 로봇 인공지능 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3176,개별연구(CSC 현장실습-영상 기반의 3차원 환경 인식 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3177,개별연구(CSC 현장실습-지능형 사물인터넷 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3178,개별연구(CSC AI 기반 인간 행동 인지 방법 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3184,개별연구(CSC 이글아이뷰 시스템 설계/연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3185,개별연구(CSC 로봇을 활용한 작업계획 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3186,개별연구(CSC 격자구조 영상에서 격자 기본 단위 인식 및 응용 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3187,개별연구(CSC 딥러닝을이용한 CCTV영상에서의 이상행위자분석및예측기법연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3188,개별연구(CSC AI모델 보안 강화 방법 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3206,개별연구(CSC YOLO 보다 빠르고 정확한 객체 인식방법 설계),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3208,개별연구(CSC 현장실습-대용량 로그 분석을 통한 장애 감지 시스템 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3211,"개별연구(차세대 지능형 반도체 소재, 소자 물성 연구)",1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3212,개별연구(CSC 아동 사회정서 역량 극대화를 위한 CASEL-GraphRAG와 자율 AI Agent 모델 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3213,개별연구(CSC Agentic AI를 활용한 Virtual Lab 구축),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3214,개별연구(CSC 인공위성 촬영 영상 품질 개선을 위한 설명 가능한 인공지능 기술 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3215,개별연구(CSC eBPF을 활용한 운영체제 분석 및 최적화 연구2),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3216,개별연구(CSC 퍼블릭 클라우드 환경에서 Zone-to-Zone Kubernetes 네트워킹 구조 및 성능 분석 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3217,개별연구(CSC 이기종 IoT 디바이스 환경을 고려한 개인화 연합 학습 프레임워크 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3218,개별연구(CSC LLM 추론 파이프라인을 고려한 그래프 신경망 기반 자원 소모량 예측 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3219,"개별연구(CSC 자원 제약형 디바이스 클러스터 환경에서 K3s 기반 자원 오케스트레이션 기법 연구)	""",1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3220,"개별연구(CSC Agentic AI 서비스 환경에서 FaaS 기반 LLM 추론 자원 최적화 연구)	""",1.0,1,1,2025_2026_actual_offering_history
+2026,1,DAI3222,개별연구(스마트 포토닉 발광소재 및 소자 심화실습),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3001,개별연구(CS 제목과 이미지 쌍들로부터 이를 요약하는 제목과 이미지 생성),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3070,개별연구(CSC 로봇 3차원 지도 생성 및 위치 추정 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3075,개별연구(CSC 동형암호 활용 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3076,개별연구(CSC Privacy Enhacing Technology 심화 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3078,개별연구(CSC특정 사무프로세스 자동화를 위한 주요모듈 및 UI/UX개선연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3103,개별연구(CSC 웹기반 시큐어코딩 교육을 위한 보안약점 시나리오 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3105,개별연구(CSC 메타버스내 범죄자 회피 및 증거 기록을 위한 방안 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3133,개별연구(CSC 인공위성 촬영 영상 내 객체 탐지 및 분류 기술 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3163,개별연구(반도체산업동향이해 (한국반도체산업협회)),1.0,3,1,2025_2026_actual_offering_history
+2026,2,DAI3164,개별연구(반도체공통요소기술의이해 (한국반도체산업협회)),1.0,4,1,2025_2026_actual_offering_history
+2026,2,DAI3173,개별연구(CSC eBPF을 활용한 운영체제 분석 및 최적화 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3175,개별연구(CSC 현장실습-모바일 로봇 인공지능 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3177,개별연구(CSC 현장실습-지능형 사물인터넷 기술 개발),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3184,개별연구(CSC 이글아이뷰 시스템 설계/연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3190,개별연구(CSC 지능형 융합보안서비스 시뮬레이터 연구 심화),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3192,개별연구(SK하이닉스 반도체커리큘럼),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3209,개별연구(CSC 현장실습-플랫폼 엔지니어링을 적용한 연구용 Kubernetes 기반 IDP 구축 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3211,"개별연구(차세대 지능형 반도체 소재, 소자 물성 연구)",1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3224,개별연구(CSC 카메라 영상과 LiDAR센서 데이터 융합 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3232,개별연구(CSC LLM의 large memory footprint 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3233,개별연구(CSC 아동 사회정서 역량 극대화를 위한 CASEL-GraphRAG와 자율 AI Agent 모델 연구2),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3234,개별연구(CSC 텍스트 기반 음악 생성 모델 분석 및 개선 연구),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3235,개별연구(CSC EEG기반 수면 분석 및 Arousal Intensity 계산),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3236,개별연구(CSC 딥러닝모델을 적용한 에지노드에서의위험감지및예측성능분석2),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3237,개별연구(스마트 포토닉 나노소재 및 소자 측정평가),1.0,1,1,2025_2026_actual_offering_history
+2026,2,DAI3239,개별연구(CSC 현장실습-대용량 로그 분석을 통한 장애 감지 시스템 연구2,1.0,1,1,2025_2026_actual_offering_history

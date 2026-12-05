@@ -1,0 +1,73 @@
+﻿entry_year,module_id,module_name,course_code,course_name,source_file,source_page,link_basis
+2025,1,프로그래밍,CSC2002,심화프로그래밍,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,1,프로그래밍,CSC2003,객체지향프로그래밍,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,1,프로그래밍,CSC4010,소프트웨어공학,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,2,프로그래밍언어,CSC2006,프로그래밍언어론,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,2,프로그래밍언어,CSC4014,형식언어,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,2,프로그래밍언어,CSC4015,컴파일러,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,3,설계,CSC2004,어드벤처디자인,희망_학습_분야_맞춤형_수강_로드맵_최적화.pdf,4,project_design_pdf_module_§4.2
+2025,3,설계,CSC4004,공개SW프로젝트,희망_학습_분야_맞춤형_수강_로드맵_최적화.pdf,4,project_design_pdf_module_§4.2
+2025,4,데이터베이스,CSC4009,데이터베이스,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,4,데이터베이스,CSC4020,데이터베이스설계,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,5,네트워크,CSC4016,컴퓨터네트워크,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,5,네트워크,CSC4021,데이터통신입문,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,6,컴퓨터구조,CSC4013,컴퓨터구조,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,7,인공지능,CSC4012,인공지능,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,7,인공지능,CSC4022,머신러닝,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,7,인공지능,CSC4023,딥러닝입문,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,8,비주얼컴퓨팅,CSC4002,컴퓨터그래픽스,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,8,비주얼컴퓨팅,CSC4011,인간컴퓨터상호작용,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,9,시스템소프트웨어,CSC2005,시스템소프트웨어,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,9,시스템소프트웨어,CSC4001,운영체제,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,9,시스템소프트웨어,CSC4005,임베디드시스템,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,9,시스템소프트웨어,CSC4017,병렬처리,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,10,컴퓨터보안,CSC4024,컴퓨터보안,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,10,컴퓨터보안,CSC4030,암호학과네트워크보안,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,11,가상현실,CSC4025,가상현실,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,12,컴퓨터비전,CSC4026,컴퓨터비전입문,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,13,비주얼컴퓨팅심화,CSC4003,디지털영상처리,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,13,비주얼컴퓨팅심화,CSC4007,디지털신호처리,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,14,인공지능심화,CSC2009,인공지능수학,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,14,인공지능심화,CSC4008,다변량및시계열데이터분석,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,14,인공지능심화,CSC4027,자연어처리개론,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,15,컴퓨터보안심화,CSC4028,시큐어코딩,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,15,컴퓨터보안심화,CSC4029,웹서비스보안,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,15,컴퓨터보안심화,CSC4031,양자컴퓨팅,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,16,게임심화,CSC2010,게임프로그래밍,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2025,16,게임심화,CSC4006,게임엔진프로그래밍,25학번 이수체계 + 전공교육과정.pdf,7,official_module_table
+2026,1,프로그래밍,CSC2002,심화프로그래밍,2026년도 이수체계도.pdf,9,official_module_table
+2026,1,프로그래밍,CSC2003,객체지향프로그래밍,2026년도 이수체계도.pdf,9,official_module_table
+2026,1,프로그래밍,CSC4010,소프트웨어공학,2026년도 이수체계도.pdf,9,official_module_table
+2026,2,프로그래밍언어,CSC2006,프로그래밍언어론,2026년도 이수체계도.pdf,9,official_module_table
+2026,2,프로그래밍언어,CSC4014,형식언어,2026년도 이수체계도.pdf,9,official_module_table
+2026,2,프로그래밍언어,CSC4015,컴파일러,2026년도 이수체계도.pdf,9,official_module_table
+2026,3,설계,CSC2004,어드벤처디자인,희망_학습_분야_맞춤형_수강_로드맵_최적화.pdf,4,project_design_pdf_module_§4.2
+2026,3,설계,CSC4004,공개SW프로젝트,희망_학습_분야_맞춤형_수강_로드맵_최적화.pdf,4,project_design_pdf_module_§4.2
+2026,4,데이터베이스,CSC4009,데이터베이스,2026년도 이수체계도.pdf,9,official_module_table
+2026,4,데이터베이스,CSC4020,데이터베이스설계,2026년도 이수체계도.pdf,9,official_module_table
+2026,5,네트워크,CSC4016,컴퓨터네트워크,2026년도 이수체계도.pdf,9,official_module_table
+2026,5,네트워크,CSC4021,데이터통신입문,2026년도 이수체계도.pdf,9,official_module_table
+2026,6,컴퓨터구조,CSC4013,컴퓨터구조,2026년도 이수체계도.pdf,9,official_module_table
+2026,7,인공지능,CSC4012,인공지능,2026년도 이수체계도.pdf,9,official_module_table
+2026,7,인공지능,CSC4022,머신러닝,2026년도 이수체계도.pdf,9,official_module_table
+2026,7,인공지능,CSC4023,딥러닝입문,2026년도 이수체계도.pdf,9,official_module_table
+2026,8,비주얼컴퓨팅,CSC4002,컴퓨터그래픽스,2026년도 이수체계도.pdf,9,official_module_table
+2026,8,비주얼컴퓨팅,CSC4011,인간컴퓨터상호작용,2026년도 이수체계도.pdf,9,official_module_table
+2026,9,시스템소프트웨어,CSC2005,시스템소프트웨어,2026년도 이수체계도.pdf,9,official_module_table
+2026,9,시스템소프트웨어,CSC4001,운영체제,2026년도 이수체계도.pdf,9,official_module_table
+2026,9,시스템소프트웨어,CSC4005,임베디드시스템,2026년도 이수체계도.pdf,9,official_module_table
+2026,9,시스템소프트웨어,CSC4017,병렬처리,2026년도 이수체계도.pdf,9,official_module_table
+2026,10,컴퓨터보안,CSC4024,컴퓨터보안,2026년도 이수체계도.pdf,9,official_module_table
+2026,10,컴퓨터보안,CSC4030,암호학과네트워크보안,2026년도 이수체계도.pdf,9,official_module_table
+2026,11,가상현실,CSC4025,가상현실,2026년도 이수체계도.pdf,9,official_module_table
+2026,12,컴퓨터비전,CSC4026,컴퓨터비전입문,2026년도 이수체계도.pdf,9,official_module_table
+2026,13,비주얼컴퓨팅심화,CSC4003,디지털영상처리,2026년도 이수체계도.pdf,9,official_module_table
+2026,13,비주얼컴퓨팅심화,CSC4007,디지털신호처리,2026년도 이수체계도.pdf,9,official_module_table
+2026,14,인공지능심화,CSC2009,인공지능수학,2026년도 이수체계도.pdf,9,official_module_table
+2026,14,인공지능심화,CSC4008,다변량및시계열데이터분석,2026년도 이수체계도.pdf,9,official_module_table
+2026,14,인공지능심화,CSC4027,자연어처리개론,2026년도 이수체계도.pdf,9,official_module_table
+2026,15,컴퓨터보안심화,CSC4028,시큐어코딩,2026년도 이수체계도.pdf,9,official_module_table
+2026,15,컴퓨터보안심화,CSC4029,웹서비스보안,2026년도 이수체계도.pdf,9,official_module_table
+2026,15,컴퓨터보안심화,CSC4031,양자컴퓨팅,2026년도 이수체계도.pdf,9,official_module_table
+2026,16,게임심화,CSC2010,게임프로그래밍,2026년도 이수체계도.pdf,9,official_module_table
+2026,16,게임심화,CSC4006,게임엔진프로그래밍,2026년도 이수체계도.pdf,9,official_module_table

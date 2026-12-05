@@ -1,0 +1,9 @@
+﻿route_index,course_name,source_course_id,official_equivalent_new_course_id,validation_status
+0,"기초프로그래밍","CSC2001","","explicit_course_code"
+0,"자료구조","CSC2007","","explicit_course_code"
+0,"알고리즘","CSC2008","","explicit_course_code"
+0,"컴퓨터구성","CSC2011","","explicit_course_code"
+1,"기초프로그래밍","CSC2001","","explicit_course_code"
+1,"자료구조","CSC2007","","explicit_course_code"
+1,"알고리즘","CSC2008","","explicit_course_code"
+1,"컴퓨터구성","CSC2011","","explicit_course_code"

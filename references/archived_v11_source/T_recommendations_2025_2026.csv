@@ -1,0 +1,169 @@
+﻿route_index,entry_year,transfer,program,subject_id,course_code,course_name,curriculum_category,rule_type,min_year,max_year,target_year,target_term,source,source_page,status,note
+0,2025,not_applicable,general,SUBJ002,CSC4025,가상현실,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ003,CSC2003,객체지향프로그래밍,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ004,CSC4006,게임엔진프로그래밍,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ005,CSC2010,게임프로그래밍,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ006,CSC4004,공개SW프로젝트,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ007,CSC2001,기초프로그래밍,기초,EXACT_CHART,1,1,1,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ008,CSC4008,다변량및시계열데이터분석,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ009,CSC4009,데이터베이스,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ010,CSC4020,데이터베이스설계,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ012,CSC4021,데이터통신입문,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ013,CSC4007,디지털신호처리,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ014,CSC4003,디지털영상처리,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ015,CSC4023,딥러닝입문,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ016,CSC4022,머신러닝,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ017,CSC4017,병렬처리,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ018,CSC4010,소프트웨어공학,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ019,CSC2005,시스템소프트웨어,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ020,CSC4028,시큐어코딩,전문,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ021,CSC2002,심화프로그래밍,기초,EXACT_CHART,1,1,1,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ022,CSC2008,알고리즘,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ023,CSC4030,암호학과네트워크보안,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ024,CSC4031,양자컴퓨팅,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ025,CSC2004,어드벤처디자인,기초,EXACT_CHART,1,1,1,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ026,CSC4001,운영체제,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ027,CSC4029,웹서비스보안,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ028,CSC4011,인간컴퓨터상호작용,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ029,CSC4012,인공지능,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ030,CSC2009,인공지능수학,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ031,CSC4005,임베디드시스템,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ032,CSC2007,자료구조,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ033,CSC4027,자연어처리개론,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ034,CSC4018,종합설계1,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ035,CSC4019,종합설계2,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ037,CSC4015,컴파일러,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ038,CSC2011,컴퓨터구성,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ039,CSC4013,컴퓨터구조,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ040,CSC4002,컴퓨터그래픽스,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ041,CSC4016,컴퓨터네트워크,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ042,CSC4024,컴퓨터보안,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ043,CSC4026,컴퓨터비전입문,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ044,CSC2006,프로그래밍언어론,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+0,2025,not_applicable,general,SUBJ046,CSC4014,형식언어,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ002,CSC4025,가상현실,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ003,CSC2003,객체지향프로그래밍,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ004,CSC4006,게임엔진프로그래밍,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ005,CSC2010,게임프로그래밍,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ006,CSC4004,공개SW프로젝트,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ007,CSC2001,기초프로그래밍,기초,EXACT_CHART,1,1,1,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ008,CSC4008,다변량및시계열데이터분석,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ009,CSC4009,데이터베이스,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ010,CSC4020,데이터베이스설계,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ012,CSC4021,데이터통신입문,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ013,CSC4007,디지털신호처리,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ014,CSC4003,디지털영상처리,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ015,CSC4023,딥러닝입문,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ016,CSC4022,머신러닝,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ017,CSC4017,병렬처리,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ018,CSC4010,소프트웨어공학,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ019,CSC2005,시스템소프트웨어,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ020,CSC4028,시큐어코딩,전문,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ021,CSC2002,심화프로그래밍,기초,EXACT_CHART,1,1,1,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ022,CSC2008,알고리즘,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ023,CSC4030,암호학과네트워크보안,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ024,CSC4031,양자컴퓨팅,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ025,CSC2004,어드벤처디자인,기초,EXACT_CHART,1,1,1,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ026,CSC4001,운영체제,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ027,CSC4029,웹서비스보안,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ028,CSC4011,인간컴퓨터상호작용,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ029,CSC4012,인공지능,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ030,CSC2009,인공지능수학,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ031,CSC4005,임베디드시스템,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ032,CSC2007,자료구조,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ033,CSC4027,자연어처리개론,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ034,CSC4018,종합설계1,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ035,CSC4019,종합설계2,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ037,CSC4015,컴파일러,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ038,CSC2011,컴퓨터구성,기초,EXACT_CHART,2,2,2,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ039,CSC4013,컴퓨터구조,전문,EXACT_CHART,3,3,3,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ040,CSC4002,컴퓨터그래픽스,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ041,CSC4016,컴퓨터네트워크,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ042,CSC4024,컴퓨터보안,전문,EXACT_CHART,4,4,4,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ043,CSC4026,컴퓨터비전입문,전문,EXACT_CHART,4,4,4,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ044,CSC2006,프로그래밍언어론,기초,EXACT_CHART,2,2,2,2,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+1,2025,not_applicable,advanced,SUBJ046,CSC4014,형식언어,전문,EXACT_CHART,3,3,3,1,2025_이수체계도,PDF 6쪽 (원본 내 10쪽),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ002,CSC4025,가상현실,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ003,CSC2003,객체지향프로그래밍,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ004,CSC4006,게임엔진프로그래밍,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ005,CSC2010,게임프로그래밍,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ006,CSC4004,공개SW프로젝트,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ007,CSC2001,기초프로그래밍,기초,EXACT_CHART,1,1,1,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ008,CSC4008,다변량및시계열데이터분석,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ009,CSC4009,데이터베이스,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ010,CSC4020,데이터베이스설계,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ012,CSC4021,데이터통신입문,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ013,CSC4007,디지털신호처리,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ014,CSC4003,디지털영상처리,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ015,CSC4023,딥러닝입문,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ016,CSC4022,머신러닝,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ017,CSC4017,병렬처리,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ018,CSC4010,소프트웨어공학,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ019,CSC2005,시스템소프트웨어,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ020,CSC4028,시큐어코딩,전문,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ021,CSC2002,심화프로그래밍,기초,EXACT_CHART,1,1,1,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ022,CSC2008,알고리즘,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ023,CSC4030,암호학과네트워크보안,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ024,CSC4031,양자컴퓨팅,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ025,CSC2004,어드벤처디자인,기초,EXACT_CHART,1,1,1,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ026,CSC4001,운영체제,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ027,CSC4029,웹서비스보안,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ028,CSC4011,인간컴퓨터상호작용,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ029,CSC4012,인공지능,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ030,CSC2009,인공지능수학,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ031,CSC4005,임베디드시스템,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ032,CSC2007,자료구조,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ033,CSC4027,자연어처리개론,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ034,CSC4018,종합설계1,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ035,CSC4019,종합설계2,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ037,CSC4015,컴파일러,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ038,CSC2011,컴퓨터구성,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ039,CSC4013,컴퓨터구조,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ040,CSC4002,컴퓨터그래픽스,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ041,CSC4016,컴퓨터네트워크,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ042,CSC4024,컴퓨터보안,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ043,CSC4026,컴퓨터비전입문,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ044,CSC2006,프로그래밍언어론,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+2,2026,not_applicable,general,SUBJ046,CSC4014,형식언어,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ002,CSC4025,가상현실,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ003,CSC2003,객체지향프로그래밍,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ004,CSC4006,게임엔진프로그래밍,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ005,CSC2010,게임프로그래밍,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ006,CSC4004,공개SW프로젝트,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ007,CSC2001,기초프로그래밍,기초,EXACT_CHART,1,1,1,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ008,CSC4008,다변량및시계열데이터분석,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ009,CSC4009,데이터베이스,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ010,CSC4020,데이터베이스설계,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ012,CSC4021,데이터통신입문,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ013,CSC4007,디지털신호처리,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ014,CSC4003,디지털영상처리,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ015,CSC4023,딥러닝입문,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ016,CSC4022,머신러닝,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ017,CSC4017,병렬처리,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ018,CSC4010,소프트웨어공학,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ019,CSC2005,시스템소프트웨어,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ020,CSC4028,시큐어코딩,전문,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ021,CSC2002,심화프로그래밍,기초,EXACT_CHART,1,1,1,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ022,CSC2008,알고리즘,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ023,CSC4030,암호학과네트워크보안,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ024,CSC4031,양자컴퓨팅,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ025,CSC2004,어드벤처디자인,기초,EXACT_CHART,1,1,1,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ026,CSC4001,운영체제,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ027,CSC4029,웹서비스보안,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ028,CSC4011,인간컴퓨터상호작용,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ029,CSC4012,인공지능,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ030,CSC2009,인공지능수학,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ031,CSC4005,임베디드시스템,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ032,CSC2007,자료구조,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ033,CSC4027,자연어처리개론,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ034,CSC4018,종합설계1,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ035,CSC4019,종합설계2,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ037,CSC4015,컴파일러,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ038,CSC2011,컴퓨터구성,기초,EXACT_CHART,2,2,2,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ039,CSC4013,컴퓨터구조,전문,EXACT_CHART,3,3,3,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ040,CSC4002,컴퓨터그래픽스,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ041,CSC4016,컴퓨터네트워크,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ042,CSC4024,컴퓨터보안,전문,EXACT_CHART,4,4,4,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ043,CSC4026,컴퓨터비전입문,전문,EXACT_CHART,4,4,4,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ044,CSC2006,프로그래밍언어론,기초,EXACT_CHART,2,2,2,2,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님
+3,2026,not_applicable,advanced,SUBJ046,CSC4014,형식언어,전문,EXACT_CHART,3,3,3,1,2026_이수체계도,PDF 8쪽 (전공 이수체계도),CHART_VISUAL_TRANSCRIBED,학교 이수체계도에서 박스의 학년·학기 위치를 읽은 값; 학업이수 규정의 강제학기는 아님

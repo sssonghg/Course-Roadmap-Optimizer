@@ -1,0 +1,13 @@
+﻿route_index,rule_id,rule_value,validation
+0,"major_credit_total","60","hard_constraint"
+0,"major_professional_ratio","","not_applicable"
+0,"design_credits","","not_applicable"
+0,"capstone_path","A_OR_B","hard_constraint"
+0,"non_major_graduation_conditions","외국어시험/영어강의/교양/성적 등","not_evaluated_by_major_only_solver"
+0,"curriculum_completeness","2023_full_catalog_or_2025_2026_catalog","listed_catalog_from_school_pdf"
+1,"major_credit_total","60","hard_constraint"
+1,"major_professional_ratio","","not_applicable"
+1,"design_credits","","not_applicable"
+1,"capstone_path","A_OR_B","hard_constraint"
+1,"non_major_graduation_conditions","외국어시험/영어강의/교양/성적 등","not_evaluated_by_major_only_solver"
+1,"curriculum_completeness","2023_full_catalog_or_2025_2026_catalog","listed_catalog_from_school_pdf"

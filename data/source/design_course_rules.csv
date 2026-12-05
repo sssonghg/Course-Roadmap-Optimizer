@@ -1,0 +1,5 @@
+﻿course_id,subject_id,course_name,design_recognition_rule,input_basis,policy_status,notes
+CSC2004,SUBJ025,어드벤처디자인,full_course_credit,user_confirmed_2026-11-26,project_adopted,earned credits for passed courses; catalog credits for planned courses; exclude individual research
+CSC4004,SUBJ006,공개SW프로젝트,full_course_credit,user_confirmed_2026-11-26,project_adopted,earned credits for passed courses; catalog credits for planned courses; exclude individual research
+CSC4018,SUBJ034,종합설계1,full_course_credit,user_confirmed_2026-11-26,project_adopted,earned credits for passed courses; catalog credits for planned courses; exclude individual research
+CSC4019,SUBJ035,종합설계2,full_course_credit,user_confirmed_2026-11-26,project_adopted,earned credits for passed courses; catalog credits for planned courses; exclude individual research

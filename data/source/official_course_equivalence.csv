@@ -1,0 +1,53 @@
+﻿old_course_id,old_course_name,new_course_id,new_course_name,recognition_rule,guide_years,source_pages,normalization_allowed,mapping_status,warning
+AIB2001,인공지능기초수학,CSC2009,인공지능수학,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_table_verified,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지
+AIC2003,데이터사이언스개론,SCS4046,데이터사이언스개론,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_table_verified,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지
+AIC2005,인공지능개론,CSC4012,인공지능,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AIC2010,수치해석및최적화,CSC2009,인공지능수학,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AIC2011,AI융합콘텐츠개론,CSC4026,컴퓨터비전입문,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AID2004,데이터마이닝,SCS4049,머신러닝과데이터사이언스,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_table_verified,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지
+AIE2001,메타버스프로그래밍,CSC2010,게임프로그래밍,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AIE2006,메타버스콘텐츠디자인,CSC4011,인간컴퓨터상호작용,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AIE2009,기초융합프로젝트1,CSC4005,임베디드시스템,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+AIE2010,기초융합프로젝트2,CSC4007,디지털신호처리,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2003,시큐어코딩,CSC4028,시큐어코딩,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2004,어드벤처디자인,CSC2004,어드벤처디자인,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2007,프로그래밍기초,CSC2001,기초프로그래밍,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2008,심화프로그래밍,CSC2002,심화프로그래밍,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2009,객체지향프로그래밍,CSC2003,객체지향프로그래밍,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW2010,융합기초프로그래밍,SCS2013,파이썬프로그래밍,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_table_verified,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지
+ASW4003,웹서비스보안,CSC4029,웹서비스보안,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4009,운영체제,CSC4001,운영체제,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4010,컴퓨터그래픽스,CSC4002,컴퓨터그래픽스,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4012,머신러닝,CSC4022,머신러닝,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4014,공개SW프로젝트,CSC4004,공개SW프로젝트,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4015,임베디드시스템,CSC4005,임베디드시스템,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+ASW4016,컴퓨터보안,CSC4024,컴퓨터보안,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE2013,시스템소프트웨어와실습,CSC2005,시스템소프트웨어,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE2015,웹프로그래밍,PRI4039,인터넷프로그래밍,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE2017,자료구조와실습,CSC2007,자료구조,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE2018,컴퓨터구성,CSC2011,컴퓨터구성,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE2024,프로그래밍언어개념,CSC2006,프로그래밍언어론,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE3081,암호학과네트워크보안,CSC4030,암호학과네트워크보안,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4029,컴퓨터알고리즘과실습,CSC2008,알고리즘,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4031,형식언어,CSC4014,형식언어,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4034,컴퓨터구조,CSC4013,컴퓨터구조,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4035,컴파일러구성,CSC4015,컴파일러,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4036,인공지능,CSC4012,인공지능,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4037,데이터베이스시스템,CSC4009,데이터베이스,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4038,데이터통신입문,CSC4021,데이터통신입문,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4041,데이터베이스프로그래밍,CSC4020,데이터베이스설계,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4043,컴퓨터네트워킹,CSC4016,컴퓨터네트워크,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4053,모바일컴퓨팅,CSC4003,디지털영상처리,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4058,소프트웨어공학개론,CSC4010,소프트웨어공학,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4066,컴퓨터공학종합설계1,CSC4018,종합설계1,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4067,컴퓨터공학종합설계2,CSC4019,종합설계2,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4073,인간컴퓨터상호작용시스템,CSC4011,인간컴퓨터상호작용,general_equivalent,2024;2025;2026,S2024_GUIDE:PDF7;S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4080,양자컴퓨팅,CSC4031,양자컴퓨팅,general_equivalent,2024,S2024_GUIDE:PDF7,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4081,암호학과네트워크보안,CSC4030,암호학과네트워크보안,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4082,데이터분석및실습,CSC4008,다변량및시계열데이터분석,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+CSE4083,양자컴퓨팅,CSC4031,양자컴퓨팅,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+MME2043,멀티미디어기초수학,CSC2009,인공지능수학,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+MME2053,게임인공지능,CSC4012,인공지능,general_equivalent,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,yes,official_table_verified,학번별 학점인정 및 이수구분은 별도 검증
+MME4117,모바일웹프로그래밍(캡스톤디자인),SCS4047,웹프로그래밍,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_one_to_many_review_required,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지; 기존 과목 1개에 후속 과목 여러 개: 자동 병합 금지
+MME4117,모바일웹프로그래밍(캡스톤디자인),SCS4048,모바일프로그래밍,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_one_to_many_review_required,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지; 기존 과목 1개에 후속 과목 여러 개: 자동 병합 금지
+MME4123,사운드처리,CSC4007,디지털신호처리,retake_only,2025;2026,S2025_GUIDE:PDF7;S2026_GUIDE:PDF206,no,official_table_verified,재수강만 인정: 일반적인 졸업학점 통합/신규 수강 인정 여부로 사용 금지
