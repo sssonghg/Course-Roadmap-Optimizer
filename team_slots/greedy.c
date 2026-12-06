@@ -5,7 +5,7 @@
 // Greedy 수강 로드맵
 // 1. 필수 과목(전공필수 + 졸업경로)을 배치 가능한 학기가 적은 순으로 배치
 // 2. 남은 학점을 채울 때까지 (과목, 학기) 하나씩 추가
-// 기준: 초과학점 적은 것 -> 사용자 RGTO 순서로 계획 점수 비교
+// 기준: 초과학점 적은 것 -> 시스템/연구 RGTO 순서로 계획 점수 비교
 
 static long g_evaluations; // 탐색 규모: 계획 점수 계산 횟수
 long greedy_last_evaluations(void) { return g_evaluations; }

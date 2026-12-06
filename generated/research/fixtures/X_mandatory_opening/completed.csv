@@ -1,0 +1,6 @@
+student_id,original_course_code,original_course_name,is_passed,is_general_education,earned_credits,official_major_credit_recognized,official_professional_credit_recognized,official_design_credit_recognized
+RESEARCH_FAKE,CSC2001,CSC2001,yes,no,3,3,0,0
+RESEARCH_FAKE,CSC2007,CSC2007,yes,no,3,3,0,0
+RESEARCH_FAKE,CSC2008,CSC2008,yes,no,3,3,0,0
+RESEARCH_FAKE,CSC2011,CSC2011,yes,no,3,3,0,0
+RESEARCH_FAKE,CSC4018,CSC4018,yes,no,3,3,0,0

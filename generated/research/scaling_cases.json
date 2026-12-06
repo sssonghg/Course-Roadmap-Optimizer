@@ -1,0 +1,212 @@
+[
+  {
+    "id": "size_n_1",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      7
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_n_2",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      10
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_n_3",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_n_5",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      1,
+      4,
+      7,
+      9,
+      10
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_n_10",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_n_16",
+    "scenario": "후보수 변화",
+    "completed": "all_required",
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "goal": 6,
+    "semesters": 4
+  },
+  {
+    "id": "size_s_1",
+    "scenario": "학기수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 12,
+    "semesters": 1
+  },
+  {
+    "id": "size_s_2",
+    "scenario": "학기수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 12,
+    "semesters": 2
+  },
+  {
+    "id": "size_s_4",
+    "scenario": "학기수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 12,
+    "semesters": 4
+  },
+  {
+    "id": "size_s_6",
+    "scenario": "학기수 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 12,
+    "semesters": 6
+  },
+  {
+    "id": "size_goal_3",
+    "scenario": "목표학점 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 3,
+    "semesters": 4
+  },
+  {
+    "id": "size_goal_9",
+    "scenario": "목표학점 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 9,
+    "semesters": 4
+  },
+  {
+    "id": "size_goal_15",
+    "scenario": "목표학점 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 15,
+    "semesters": 4
+  },
+  {
+    "id": "size_goal_24",
+    "scenario": "목표학점 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 24,
+    "semesters": 4
+  },
+  {
+    "id": "size_goal_30",
+    "scenario": "목표학점 변화",
+    "completed": "all_required",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 30,
+    "semesters": 4
+  },
+  {
+    "id": "demo",
+    "scenario": "기존 데모",
+    "modules": [
+      7,
+      9,
+      10
+    ],
+    "goal": 24,
+    "semesters": 4
+  }
+]

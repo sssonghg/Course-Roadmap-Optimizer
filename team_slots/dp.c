@@ -15,7 +15,7 @@
  * 부분 계획의 평균 점수를 비교하면 최적해를 잘못 제거할 수 있다.
  *
  * 일반 권장 순서는 점수로만 평가하며, 같은 학기 수강은 순서 준수로 세지 않는다.
- * 자원 한도 초과는 '해 없음'과 구분하여 TEAM_INTERNAL_ERROR로 반환한다.
+ * 자원 한도 초과는 '해 없음'과 구분하여 TEAM_RESOURCE_LIMIT로 반환한다.
  */
 #define DP_MAX_COURSES 63
 #ifndef DP_MAX_STATES
@@ -251,7 +251,7 @@ static TeamStatus search_with_credit_limit(Solver *solver, DS_Plan *result) {
             solver->peak_states = current.count;
         }
         if (solver->has_error) {
-            status = TEAM_INTERNAL_ERROR;
+            status = TEAM_RESOURCE_LIMIT;
             goto done;
         }
         if (!current.count) {
@@ -375,7 +375,7 @@ TeamStatus team_run_dp(const DS_Dataset *dataset, const DS_Context *student, con
         if (student->in_curriculum[i] && !student->already_completed[i] &&
             plan_course_allowed(dataset, student, metrics, (int)i)) {
             if (solver.course_count == DP_MAX_COURSES) {
-                return TEAM_INTERNAL_ERROR;
+                return TEAM_RESOURCE_LIMIT;
             }
             int k = solver.course_count++;
             solver.course_index[k] = (int)i;

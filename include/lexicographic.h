@@ -3,7 +3,7 @@
 #include "dataset.h"
 #include <stddef.h>
 
-/* PDF 10.1..10.4 and user override: freely ordered RGTO (24 valid permutations).
+/* PDF 10.1..10.4: system RGTO policy; comparison supports research permutations.
  R is an ordered vector of 1..16 user-selected module credit totals.
  G = satisfied / applicable direct+transitively inferred sequence pairs.
  T = MEAN absolute semester distance, minimized.

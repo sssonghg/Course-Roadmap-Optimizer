@@ -6,7 +6,31 @@ typedef TeamStatus(*Algo)(const DS_Dataset*,const DS_Context*,const LexData*,DS_
 static int run_one(const char*label,Algo fn,const DS_Dataset*d,const DS_Context*c,const LexData*m,LexScore*out,PlanHardCheck*hard_out,int*present){
  DS_Plan p={0};TeamStatus t=fn(d,c,m,&p);printf("%s: status=%d, plan choices=%zu\n",label,(int)t,p.count);
  if(t==TEAM_NOT_IMPLEMENTED){printf("  Team implementation still pending.\n");return 0;}
- if(t!=TEAM_OK)return 0;
+ if(t!=TEAM_OK){
+  if(t==TEAM_RESOURCE_LIMIT)puts("  RESOURCE_LIMIT: optimality/feasibility not determined.");
+  else if(t==TEAM_INPUT_INCOMPLETE)puts("  INPUT_INCOMPLETE: supply missing data before drawing conclusions.");
+  else if(t==TEAM_NO_SOLUTION)puts(fn==team_run_greedy?
+   "  SEARCH_FAILED: Greedy failure does not prove infeasibility.":
+   "  NO_SOLUTION: exhaustive solver completed without a valid plan for these inputs.");
+  else puts("  INTERNAL_ERROR: no feasibility conclusion.");
+  DS_Plan partial;plan_make_provisional(d,c,m,&partial);
+  puts("  PROVISIONAL ONLY: first-fit partial plan; not a certified final roadmap.");
+  plan_print_choices(d,c,&partial);PlanHardCheck partial_hard;
+  plan_validate_hard(d,c,&partial,m,&partial_hard);plan_print_hard(&partial_hard);
+  int shortfall=c->profile.remaining_major_half-partial_hard.planned_half;
+  printf("  Remaining credit shortfall=%.1f, missing core=%d\n",shortfall>0?shortfall/2.0:0,partial_hard.required_missing);
+  const char *required[]={"CSC2001","CSC2007","CSC2008","CSC2011","CSC4018",
+    !strcmp(c->profile.pathway_option,"A")?"CSC4019":"SPECIAL_RESEARCH"};
+  for(int z=0;z<6;z++){
+   int ci=ds_find_course(d,required[z]),found=ci>=0&&c->already_completed[ci];
+   for(size_t j=0;j<partial.count;j++)if(partial.choices[j].course_index==ci)found=1;
+   if(!found)printf("  Missing %s: %s\n",z<4?"core":"graduation-route course",required[z]);
+  }
+  PlanPrecheck pre;plan_precheck(d,c,m,&pre);plan_print_precheck(&pre);
+  if(!pre.obviously_infeasible)puts("  ACTION: review required course openings/capacity, or try an exact solver when Greedy fails.");
+  return t==TEAM_INTERNAL_ERROR?1:0;
+ }
+ plan_print_choices(d,c,&p);
  PlanHardStatus hs=plan_validate_hard(d,c,&p,m,hard_out);plan_print_hard(hard_out);
  char err[256]={0};if(!lex_score_plan(d,c,&p,m,out,err,sizeof err)){fprintf(stderr,"scoring failed: %s\n",err);return 1;}
  lex_print_score(out);

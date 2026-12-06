@@ -81,31 +81,72 @@ int plan_compare_valid(const PlanHardCheck *a_hard,const LexScore *a,
  return lex_compare(a,b,priority);
 }
 
+static unsigned horizon_mask(const DS_Context *c){
+ unsigned mask=0;
+ for(int o=0;o<c->profile.semester_count;o++)mask|=1u<<((c->profile.start_term-1+o)%2);
+ return mask;
+}
 void plan_precheck(const DS_Dataset *d,const DS_Context *c,const LexData *m,PlanPrecheck *out){
  memset(out,0,sizeof *out);
- if(!d||!c||!m||!c->already_completed)return;
+ if(!d||!c||!m||!c->already_completed||!c->in_curriculum)return;
  out->semester_capacity_half=c->profile.semester_count*c->profile.max_credits_half;
+ unsigned horizon=horizon_mask(c);
  for(size_t ci=0;ci<d->course_count;ci++){
-  if(!c->in_curriculum[ci]||c->already_completed[ci]||
-     !plan_course_allowed(d,c,m,(int)ci))continue;
-  if(!m->offering_mask[ci]){
-   continue;
-  }
-  if(d->courses[ci].credits_half>0)out->candidate_half+=d->courses[ci].credits_half;
+  if(!c->in_curriculum[ci]||c->already_completed[ci]||!plan_course_allowed(d,c,m,(int)ci))continue;
+  if(!(m->offering_mask[ci]&horizon))continue;
+  int cr=d->courses[ci].credits_half;
+  if(cr<0)out->unknown_credit_count++;
+  else if(cr<=c->profile.max_credits_half)out->candidate_half+=cr;
  }
- if(c->profile.remaining_major_half>out->candidate_half){
+ if(c->profile.remaining_major_half>out->candidate_half&&!out->unknown_credit_count){
   out->shortfall_half=c->profile.remaining_major_half-out->candidate_half;
-  out->obviously_infeasible=1;snprintf(out->explanation,sizeof out->explanation,"selected module + mandatory offerings lack enough credits");
+  out->obviously_infeasible=1;
+  snprintf(out->explanation,sizeof out->explanation,"selected candidates lack enough known credits within the requested term types");
+  snprintf(out->suggestion,sizeof out->suggestion,"Select additional modules or revise the requested semesters/credit cap.");
  }
- if(!strcmp(c->profile.pathway_option,"B")){int research=ds_find_course(d,"SPECIAL_RESEARCH");if(research>=0&&!c->already_completed[research])out->unverified_research=1;}
  if(c->profile.remaining_major_half>out->semester_capacity_half){
   out->obviously_infeasible=1;
   snprintf(out->explanation,sizeof out->explanation,"remaining credits exceed semester_count * max_credits_per_semester");
+  snprintf(out->suggestion,sizeof out->suggestion,"Increase semesters or the credit cap (up to 18); adding modules alone cannot fix capacity.");
+ }
+ const char *ids[]={"CSC2001","CSC2007","CSC2008","CSC2011","CSC4018",
+                   !strcmp(c->profile.pathway_option,"A")?"CSC4019":"SPECIAL_RESEARCH"};
+ int mandatory_credits=0;
+ for(size_t i=0;i<sizeof ids/sizeof ids[0];i++){
+  int ci=ds_find_course(d,ids[i]);
+  if(ci<0)continue; /* missing metadata is not proof of infeasibility */
+  if(c->already_completed[ci])continue;
+  int cr=d->courses[ci].credits_half;
+  if(cr>0)mandatory_credits+=cr;
+  if(!c->in_curriculum[ci]||!(m->offering_mask[ci]&horizon)||cr>c->profile.max_credits_half){
+   out->missing_mandatory_count++;out->obviously_infeasible=1;
+   snprintf(out->explanation,sizeof out->explanation,"mandatory %s cannot fit requested terms/cap (opening mask=%u, start term=%d, semesters=%d)",ids[i],m->offering_mask[ci],c->profile.start_term,c->profile.semester_count);
+   snprintf(out->suggestion,sizeof out->suggestion,"Revise start term, semester count or credit cap; the selected graduation route is preserved.");
+  }
+ }
+ if(mandatory_credits>out->semester_capacity_half){
+  out->obviously_infeasible=1;
+  snprintf(out->explanation,sizeof out->explanation,"uncompleted mandatory credits exceed total term capacity");
+  snprintf(out->suggestion,sizeof out->suggestion,"Increase semesters or the credit cap to accommodate all mandatory courses.");
+ }
+ if(!strcmp(c->profile.pathway_option,"B")){
+  int research=ds_find_course(d,"SPECIAL_RESEARCH");
+  if(research>=0&&!c->already_completed[research])out->unverified_research=1;
  }
  if(!strcmp(c->profile.pathway_option,"A")){
   int a=ds_find_course(d,"CSC4018"),b=ds_find_course(d,"CSC4019");
-  if(a>=0&&b>=0&&!c->already_completed[a]&&!c->already_completed[b]&&c->profile.semester_count<2){
-   out->obviously_infeasible=1;snprintf(out->explanation,sizeof out->explanation,"route A needs at least two terms if both capstones are missing");
+  if(a>=0&&b>=0){
+   int possible=c->already_completed[a]&&c->already_completed[b];
+   for(int x=-1;x<c->profile.semester_count;x++)for(int y=-1;y<c->profile.semester_count;y++){
+    int ax=c->already_completed[a]?x==-1:x>=0&&(m->offering_mask[a]&(1u<<((c->profile.start_term-1+x)%2)));
+    int by=c->already_completed[b]?y==-1:y>=0&&(m->offering_mask[b]&(1u<<((c->profile.start_term-1+y)%2)));
+    if(ax&&by&&x<y)possible=1;
+   }
+   if(!possible){
+    out->obviously_infeasible=1;
+    snprintf(out->explanation,sizeof out->explanation,"route A has no opening-term assignment with capstone 1 before capstone 2");
+    snprintf(out->suggestion,sizeof out->suggestion,"Revise the start term or semester count; semesters and graduation route are never changed automatically.");
+   }
   }
  }
 }
@@ -113,7 +154,44 @@ void plan_print_precheck(const PlanPrecheck *r){
  printf("PRECHECK: available candidate credits<=%.1f / term capacity<=%.1f / shortfall at least %.1f; %s\n",
  r->candidate_half/2.0,r->semester_capacity_half/2.0,r->shortfall_half/2.0,
  r->obviously_infeasible?"NECESSARY_CONDITION_FAIL":"NOT_PROVEN_INFEASIBLE");
+ if(r->unknown_credit_count)puts("  Candidate credits include unknown data; credit shortage cannot be certified from known totals alone.");
  if(r->unverified_research)puts("  Research planning group: 1 credit, both terms historically offered; actual future DAI topic/seat must be confirmed before registration.");
  if(r->explanation[0])printf("  REASON: %s\n",r->explanation);
+ if(r->suggestion[0])printf("  ACTION: %s\n",r->suggestion);
  puts("  Passing precheck does NOT prove that a full semester-assigned solution exists.");
+}
+void plan_print_choices(const DS_Dataset *d,const DS_Context *c,const DS_Plan *p){
+ for(int off=0;off<c->profile.semester_count;off++){
+  int term=(c->profile.start_term-1+off)%2+1;
+  int year=c->profile.start_year+(c->profile.start_term-1+off)/2;
+  for(size_t j=0;j<p->count;j++)if(p->choices[j].semester_offset==off){
+   const DS_Course *x=&d->courses[p->choices[j].course_index];
+   printf("  %d-%d: %s %s (%.1f credits)\n",year,term,x->id,x->name,x->credits_half/2.0);
+  }
+ }
+}
+void plan_make_provisional(const DS_Dataset *d,const DS_Context *c,const LexData *m,DS_Plan *p){
+ *p=(DS_Plan){0};
+ int *used=calloc(d->course_count,sizeof *used);
+ int *term=calloc((size_t)c->profile.semester_count,sizeof *term);
+ if(!used||!term){free(used);free(term);return;}
+ const char *ids[]={"CSC2001","CSC2007","CSC2008","CSC2011","CSC4018",
+                   !strcmp(c->profile.pathway_option,"A")?"CSC4019":"SPECIAL_RESEARCH"};
+ int cap1=ds_find_course(d,"CSC4018"),cap2=ds_find_course(d,"CSC4019"),cap1off=-1,total=0;
+ for(size_t z=0;z<6+d->course_count;z++){
+  int ci=z<6?ds_find_course(d,ids[z]):(int)(z-6);
+  if(ci<0||used[ci]||c->already_completed[ci]||!c->in_curriculum[ci]||!plan_course_allowed(d,c,m,ci))continue;
+  if(z>=6&&total>=c->profile.remaining_major_half)break;
+  int cr=d->courses[ci].credits_half;
+  if(cr<0)continue;
+  for(int off=0;off<c->profile.semester_count;off++){
+   if(!strcmp(c->profile.pathway_option,"A")&&ci==cap2&&cap1>=0&&!c->already_completed[cap1]&&(cap1off<0||off<=cap1off))continue;
+   if(!(m->offering_mask[ci]&(1u<<((c->profile.start_term-1+off)%2)))||term[off]+cr>c->profile.max_credits_half)continue;
+   if(p->count==DS_MAX_PLAN)break;
+   p->choices[p->count++]=(DS_PlanChoice){ci,off};used[ci]=1;term[off]+=cr;total+=cr;
+   if(ci==cap1)cap1off=off;
+   break;
+  }
+ }
+ free(used);free(term);
 }

@@ -80,7 +80,7 @@ typedef struct {
  int module_priority[DS_MAX_MODULE_PREFERENCES]; /* ordered unique IDs 1..16, one or more */
  int module_priority_count;
  int remaining_major_half; /* user-entered NEW major credit target; independent of recorded completions */
- char metric_priority[5]; /* user-chosen permutation of RGTO, e.g. "GROT"; NUL terminated */
+ char metric_priority[5]; /* system policy; research overrides only; NUL terminated */
  int entry_year, current_grade, start_year, start_term, semester_count, max_credits_half; /* allows grade >=5; cohort selects curriculum */
 } DS_Profile;
 

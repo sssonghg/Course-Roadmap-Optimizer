@@ -1,10 +1,12 @@
 #include "dataset.h"
+#include "objective_policy.h"
 #include "csv_io.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <errno.h>
 #include <ctype.h>
+#include <math.h>
 #include <sys/stat.h>
 #ifdef _WIN32
 #include <direct.h>
@@ -12,7 +14,7 @@
 static void cp(char*to,size_t cap,const char*from){snprintf(to,cap,"%s",from?from:"");}
 #define COPY(dst,src) cp(dst,sizeof(dst),(src))
 static int parse_int(const char*s,int fallback){if(!s||!*s)return fallback;char*end;long v=strtol(s,&end,10);return *end?fallback:(int)v;}
-static int parse_half(const char*s){if(!s||!*s)return -1;char*end;double v=strtod(s,&end);if(*end||v<0||v>500)return -1;int doubled=(int)(v*2+.5);return (v*2-doubled)<0.00001&&(doubled-v*2)<.00001?doubled:-1;}
+static int parse_half(const char*s){if(!s||!*s)return -1;char*end;double v=strtod(s,&end);if(end==s||*end||!isfinite(v)||v<0||v>500)return -1;int doubled=(int)(v*2+.5);return (v*2-doubled)<0.00001&&(doubled-v*2)<.00001?doubled:-1;}
 int ds_load_profile(const char*path,DS_Profile*p,char*err,size_t cap){
  CsvFile f;CsvRow r;memset(p,0,sizeof *p);
  if(!csv_open(&f,path,err,cap))return 0;
@@ -31,10 +33,8 @@ int ds_load_profile(const char*path,DS_Profile*p,char*err,size_t cap){
   if(p->module_priority_count>=DS_MAX_MODULE_PREFERENCES){csv_row_free(&r);csv_close(&f);snprintf(err,cap,"too many module preferences");return 0;}
   p->module_priority[p->module_priority_count++]=parse_int(tok,0);tok=strtok(NULL,"; ");
  }
- const char*order=csv_cell(&f,&r,"metric_priority_order");if(!order[0])order="RGTO";
- if(strlen(order)>=sizeof p->metric_priority){csv_row_free(&r);csv_close(&f);snprintf(err,cap,"bad metric priority");return 0;}
- COPY(p->metric_priority,order);
- for(int k=0;p->metric_priority[k];k++)p->metric_priority[k]=(char)toupper((unsigned char)p->metric_priority[k]);
+ /* Legacy CSV metric_priority_order is intentionally ignored (PDF 5.2). */
+ COPY(p->metric_priority,ROADMAP_METRIC_PRIORITY);
  COPY(p->pathway_option,csv_cell(&f,&r,"pathway_option"));
  p->start_year=parse_int(csv_cell(&f,&r,"plan_start_year"),0);
  p->start_term=parse_int(csv_cell(&f,&r,"plan_start_term"),0);

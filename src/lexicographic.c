@@ -242,7 +242,7 @@ void lex_print_priority_guide(const LexData *m,const DS_Profile *p){
  printf("MODULE CHOICES (%d): ",p->module_priority_count);
  for(int i=0;i<p->module_priority_count;i++)printf("%s%d:%s",i?" > ":"",p->module_priority[i],lex_module_name(m,p->module_priority[i]));
  puts("");
- printf("USER RGTO ORDER: %s. Hard constraints -> minimum excess credits -> this order.\n",p->metric_priority);
+ printf("SYSTEM RGTO ORDER: %s. Hard constraints -> minimum excess credits -> this order.\n",p->metric_priority);
 }
 void lex_print_score(const LexScore *s){
  printf("  R selected module credits:");for(int i=0;i<s->module_priority_count;i++)printf(" %.1f",s->module_credits_half[i]/2.0);puts("");

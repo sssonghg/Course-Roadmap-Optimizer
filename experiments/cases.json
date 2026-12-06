@@ -1,0 +1,21 @@
+[
+ {"id":"A_full_entry","scenario":"A 입학 전체 로드맵","grade":1,"semesters":8,"goal":60,"modules":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]},
+ {"id":"A_small","scenario":"A 소규모 입학 검증","grade":1,"semesters":4,"goal":24,"modules":[4]},
+ {"id":"B_partial","scenario":"B 일부 필수 이수","completed":["CSC2001","CSC2007"],"semesters":4,"goal":18,"modules":[1,4]},
+ {"id":"C_near_finish","scenario":"C 남은 학점 적음","completed":"all_required","semesters":2,"goal":3,"modules":[7,9,10]},
+ {"id":"D_short_horizon","scenario":"D 남은 학기 적음","completed":"all_required","semesters":1,"goal":12,"cap":12,"modules":[1,4]},
+ {"id":"E_return_term2","scenario":"E 엇복학","completed":["CSC2001","CSC2007","CSC2008","CSC2011"],"start_term":2,"semesters":3,"goal":15,"modules":[1,4]},
+ {"id":"F_extended","scenario":"F 초과학기","completed":"all_required","grade":5,"semesters":2,"goal":9,"modules":[1,4]},
+ {"id":"G_many_modules","scenario":"G 여러 희망 분야","completed":"all_required","semesters":3,"goal":15,"modules":[7,9,10]},
+ {"id":"H_other_goal","scenario":"H 복수전공 등 목표 차이","completed":"all_required","semesters":2,"goal":6,"modules":[1,4]},
+ {"id":"I_recognition","scenario":"I 편입/전과 인정 과목","completed":["CSC2001","CSC2007","CSC2011"],"semesters":3,"goal":12,"modules":[1,4]},
+ {"id":"B_research","scenario":"경로 B 신규 연구","route":"B","completed":["CSC2001","CSC2007","CSC2008","CSC2011"],"semesters":2,"goal":10,"modules":[7,10]},
+ {"id":"B_research_done","scenario":"경로 B 연구 기이수","route":"B","completed":["CSC2001","CSC2007","CSC2008","CSC2011","CSC4018","DAI3069"],"semesters":2,"goal":6,"modules":[7,10]},
+ {"id":"X_credit_shortage","scenario":"불가능 후보 학점 부족","completed":"all_required","semesters":4,"goal":12,"modules":[7]},
+ {"id":"X_capacity","scenario":"불가능 학기 용량 부족","completed":"all_required","semesters":1,"goal":15,"cap":6,"modules":[1,4]},
+ {"id":"X_capstone_order","scenario":"불가능 종합설계 순서","completed":["CSC2001","CSC2007","CSC2008","CSC2011"],"semesters":1,"goal":6,"modules":[4]},
+ {"id":"X_mandatory_opening","scenario":"불가능 필수 개설 학기","completed":["CSC2001","CSC2007","CSC2008","CSC2011","CSC4018"],"semesters":1,"start_term":1,"goal":3,"modules":[4]},
+ {"id":"Z_zero_goal","scenario":"잔여 0이어도 필수 배정","completed":["CSC2001","CSC2007","CSC2008","CSC2011"],"semesters":2,"goal":0,"modules":[4]},
+ {"id":"Z_no_new_courses","scenario":"잔여 0 필수 모두 기이수","completed":"all_required","semesters":2,"goal":0,"modules":[7]},
+ {"id":"Y_2026","scenario":"2026 교육과정","entry_year":2026,"completed":["CSC2001","CSC2007","CSC2008","CSC2011"],"semesters":3,"goal":12,"modules":[7,10]}
+]

@@ -1,0 +1,8555 @@
+{
+  "policy": "Production G=0 when no pairs; existing completed→new pairs count as satisfied. Alternative scores are post-hoc diagnostics only, not optimized alternatives.",
+  "zero_pair_plans": 24,
+  "plans_with_omitted_predecessors": 216,
+  "plans_with_single_term_courses": 270,
+  "changed_annual_offering_patterns": 2,
+  "offering_union_rule": "An opening is allowed if observed in either 2025 or 2026; future repetition is an assumption.",
+  "offering": [
+    {
+      "code": "CSC4025",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC2003",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        5.0,
+        3.0
+      ],
+      "normalized": [
+        1.0,
+        0.6
+      ]
+    },
+    {
+      "code": "CSC4006",
+      "year_masks": [
+        1,
+        0
+      ],
+      "mask": 1,
+      "annual_pattern_changed": true,
+      "means": [
+        0.5,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC2010",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4004",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        3.0,
+        2.5
+      ],
+      "normalized": [
+        1.0,
+        0.8333333333333334
+      ]
+    },
+    {
+      "code": "CSC2001",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        6.5,
+        5.0
+      ],
+      "normalized": [
+        1.0,
+        0.7692307692307693
+      ]
+    },
+    {
+      "code": "CSC4008",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4009",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        4.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4020",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        3.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4021",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        2.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4007",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4003",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4023",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        4.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4022",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        4.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4017",
+      "year_masks": [
+        0,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": true,
+      "means": [
+        0.5,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4010",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        2.5
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2005",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        5.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4028",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC2002",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        3.0,
+        4.0
+      ],
+      "normalized": [
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2008",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        3.0,
+        6.0
+      ],
+      "normalized": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4030",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        2.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4031",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC2004",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        4.5,
+        4.0
+      ],
+      "normalized": [
+        1.0,
+        0.8888888888888888
+      ]
+    },
+    {
+      "code": "CSC4001",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        3.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4029",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4011",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4012",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        4.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2009",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.5
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4005",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        2.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2007",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        6.5,
+        2.0
+      ],
+      "normalized": [
+        1.0,
+        0.3076923076923077
+      ]
+    },
+    {
+      "code": "CSC4027",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4018",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        4.0,
+        3.5
+      ],
+      "normalized": [
+        1.0,
+        0.875
+      ]
+    },
+    {
+      "code": "CSC4019",
+      "year_masks": [
+        3,
+        3
+      ],
+      "mask": 3,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        3.0
+      ],
+      "normalized": [
+        0.3333333333333333,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4015",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.5
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2011",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        4.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4013",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        2.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4002",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        2.5,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4016",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        3.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4024",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        1.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "CSC4026",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        1.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC2006",
+      "year_masks": [
+        2,
+        2
+      ],
+      "mask": 2,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        3.0
+      ],
+      "normalized": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "code": "CSC4014",
+      "year_masks": [
+        1,
+        1
+      ],
+      "mask": 1,
+      "annual_pattern_changed": false,
+      "means": [
+        2.0,
+        0.0
+      ],
+      "normalized": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "code": "SPECIAL_RESEARCH",
+      "year_masks": [
+        0,
+        0
+      ],
+      "mask": 0,
+      "annual_pattern_changed": false,
+      "means": [
+        0.0,
+        0.0
+      ],
+      "normalized": [
+        0,
+        0
+      ]
+    }
+  ],
+  "plan_diagnostics": [
+    {
+      "case": "A_full_entry",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 0.994444444444,
+      "O_both_terms_only": 0.9876543209876544
+    },
+    {
+      "case": "A_full_entry",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_full_entry",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 0.994444444444,
+      "O_both_terms_only": 0.9876543209876544
+    },
+    {
+      "case": "A_full_entry",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 0.994444444444,
+      "O_both_terms_only": 0.9876543209876544
+    },
+    {
+      "case": "A_full_entry",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_full_entry",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 15,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 11,
+      "both_term_courses": 9,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 0.913461538462,
+      "O_both_terms_only": 0.8615384615384615
+    },
+    {
+      "case": "A_small",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "A_small",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 0.833333333333,
+      "G_pairs": 6,
+      "zero_pair_G_alternative_1": 0.833333333333,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 3,
+      "both_term_courses": 5,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_partial",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_partial",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 2,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "C_near_finish",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 0.92,
+      "O_both_terms_only": 0.9
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "E_return_term2",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.42857142857142855,
+      "single_term_courses": 1,
+      "both_term_courses": 4,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 0.916666666667,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "F_extended",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "F_extended",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 5,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8333333333333334,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "G_many_modules",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 8,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2005",
+          "CSC4001"
+        ],
+        [
+          "CSC2005",
+          "CSC4005"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.8,
+      "single_term_courses": 5,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "H_other_goal",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 1,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 0.677083333333,
+      "O_both_terms_only": 0.5694444444444444
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "I_recognition",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 1,
+      "both_term_courses": 3,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 0.958333333333,
+      "O_both_terms_only": 0.875
+    },
+    {
+      "case": "B_research",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.6,
+      "single_term_courses": 2,
+      "both_term_courses": 1,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 2,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "B_research_done",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 3,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 1.0,
+      "single_term_courses": 2,
+      "both_term_courses": 0,
+      "O": 1.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "X_mandatory_opening",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.3333333333333333,
+      "single_term_courses": 0,
+      "both_term_courses": 1,
+      "O": 0.333333333333,
+      "O_both_terms_only": 0.3333333333333333
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_zero_goal",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 1,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.2,
+      "single_term_courses": 0,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Z_no_new_courses",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 0.0,
+      "G_pairs": 0,
+      "zero_pair_G_alternative_1": 1,
+      "omitted_predecessor_pairs": [],
+      "G_with_missing_predecessors_unsatisfied": 0,
+      "single_term_courses": 0,
+      "both_term_courses": 0,
+      "O": 0.0,
+      "O_both_terms_only": null
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGTO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGTO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGTO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGTO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGOT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGOT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGOT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "RGOT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTGO",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTGO",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTGO",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTGO",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTOG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTOG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTOG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "RTOG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 0.802083333333,
+      "O_both_terms_only": 0.6041666666666666
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROGT",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROGT",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROGT",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROGT",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROTG",
+      "algorithm": "greedy",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROTG",
+      "algorithm": "dp",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROTG",
+      "algorithm": "backtracking",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    },
+    {
+      "case": "Y_2026",
+      "order": "ROTG",
+      "algorithm": "oracle",
+      "G": 1.0,
+      "G_pairs": 4,
+      "zero_pair_G_alternative_1": 1.0,
+      "omitted_predecessor_pairs": [
+        [
+          "CSC2004",
+          "CSC4018"
+        ],
+        [
+          "CSC2004",
+          "CSC4019"
+        ],
+        [
+          "CSC4004",
+          "CSC4018"
+        ],
+        [
+          "CSC4004",
+          "CSC4019"
+        ]
+      ],
+      "G_with_missing_predecessors_unsatisfied": 0.5,
+      "single_term_courses": 2,
+      "both_term_courses": 2,
+      "O": 1.0,
+      "O_both_terms_only": 1.0
+    }
+  ]
+}

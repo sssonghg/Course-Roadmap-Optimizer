@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "seed": 20261207,
+  "orders": ["RGTO", "RGOT", "RTGO", "RTOG", "ROGT", "ROTG"],
+  "baseline_order": "RGTO",
+  "selection_rule": "R is fixed first. Retain G before T before O because educational sequence and timing precede section opportunity in the project's stated policy. Report all measured trade-offs; only change policy with an explicit educational decision justified by those trade-offs. No weighted sum, no selection by speed, and no claim of an objectively best educational ordering.",
+  "timeout_seconds": 3,
+  "performance_repetitions": 3,
+  "oracle_max_candidates": 10,
+  "oracle_max_nodes": 10000000,
+  "measurement": "Fresh sequential process per algorithm and order. Solve-only monotonic wall and CPU times; whole-process peak RSS includes input loading/runtime, not solver-only allocation. Timeouts are censored observations, never infeasibility or measured completion times.",
+  "comparison": "Hard PASS, minimum excess credits, then lexicographic R-vector and selected G/T/O order. Independent oracle searches all candidate inclusion/semester assignments, with only offering and term-capacity feasibility pruning; shares common final checker/scorer. Objective ties count as optimal matches even if assignments differ.",
+  "case_policy": "Fictional controlled cases use existing official/project course data. Recognition cases encode already-completed courses, not an actual recognition decision. Large full-entry cases may reach resource limits and are retained as unresolved observations."
+}

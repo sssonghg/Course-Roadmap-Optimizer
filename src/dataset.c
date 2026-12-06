@@ -177,14 +177,16 @@ int ds_export(const DS_Dataset*d,const char*dir,char*err,size_t cap){if(!mkdir_o
   fprintf(f,"%d,%d,",!!(c->historical_term_mask&1),!!(c->historical_term_mask&2));
   cell(f,c->subject_id,0);fprintf(f,"%d,",c->is_design_course);
   halfval(f,c->design_credits_half,0);cell(f,c->is_design_course?"full_course_credit":"not_design",1);
- }fclose(f);
+ }
+ fclose(f);
  f=out(dir,"dataset_design_courses.csv",err,cap);if(!f)return 0;
  fprintf(f,"course_id,course_name,credits,design_credits,design_recognition_rule,source_basis\n");
  for(size_t i=0;i<d->course_count;i++)if(d->courses[i].is_design_course){
   const DS_Course *c=&d->courses[i];cell(f,c->id,0);cell(f,c->name,0);
   halfval(f,c->credits_half,0);halfval(f,c->design_credits_half,0);
   cell(f,"full_course_credit",0);cell(f,"user_confirmed_2026-11-26",1);
- }fclose(f);
+ }
+ fclose(f);
  f=out(dir,"dataset_policies.csv",err,cap);if(!f)return 0;fprintf(f,"route_index,entry_year,transferred_to_computer_ai,program_type,major_scope,policy_id,route_status,major_min_credits,professional_min_pct,design_min_credits,required_credit_min,explicit_elective_credit_min,required_course_count,required_course_rule,thesis_rule\n");for(size_t i=0;i<d->policy_count;i++){const DS_Policy*p=&d->policies[i];fprintf(f,"%zu,%d,",i,p->entry_year);cell(f,p->transfer,0);cell(f,p->program,0);cell(f,p->scope,0);cell(f,p->policy_id,0);cell(f,p->route_status,0);halfval(f,p->major_min_half,0);integer(f,p->professional_min_pct,0);halfval(f,p->design_min_half,0);halfval(f,p->required_credit_min_half,0);halfval(f,p->elective_credit_min_half,0);integer(f,p->required_course_count,0);cell(f,p->required_course_rule,0);cell(f,p->thesis_rule,1);}fclose(f);
  f=out(dir,"dataset_curriculum.csv",err,cap);if(!f)return 0;fprintf(f,"route_index,course_id,course_name,category,major_eligibility,general_requirement,advanced_requirement,reference_term,recommended_year,recommended_term,course_in_catalog\n");for(size_t i=0;i<d->curriculum_count;i++){const DS_Curriculum*p=&d->curriculum[i];fprintf(f,"%d,",p->policy_index);cell(f,p->course_code,0);cell(f,p->course_name,0);cell(f,p->category,0);cell(f,p->eligible,0);cell(f,p->general_requirement,0);cell(f,p->advanced_requirement,0);cell(f,p->curriculum_term,0);integer(f,p->recommended_year,0);integer(f,p->recommended_term,0);fprintf(f,"%d\n",ds_find_course(d,p->course_code)>=0);}fclose(f);
  /* One record per (academic route, guide-defined logical course). 2024 cross-year source rows can duplicate a subject. */
@@ -234,7 +236,8 @@ int ds_export(const DS_Dataset*d,const char*dir,char*err,size_t cap){if(!mkdir_o
   for(size_t i=0;i<d->pathway_count;i++)if(d->pathways[i].policy_index==(int)p&&strstr(d->pathways[i].must_complete,"DAI0000"))research_path=1;
   if(!research_req&&!research_path)continue;
   fprintf(f,"%zu,%d,",p,d->policies[p].entry_year);cell(f,d->policies[p].transfer,0);cell(f,d->policies[p].program,0);cell(f,"SUBJ057",0);cell(f,research_req?"REQUIRED_RESEARCH_1_2_RULE":"PATHWAY_OPTION",0);fprintf(f,"USER_CONFIRMED_DAI_1_CREDIT_ONE_TOPIC\n");
- }fclose(f);
+ }
+ fclose(f);
  f=out(dir,"dataset_equivalences.csv",err,cap);if(!f)return 0;fprintf(f,"old_course_id,new_course_id,recognition_rule,normalization_allowed\n");for(size_t i=0;i<d->equivalence_count;i++){const DS_Equivalence*p=&d->equivalences[i];cell(f,p->old_code,0);cell(f,p->new_code,0);cell(f,p->rule,0);fprintf(f,"%d\n",p->normalization_allowed);}fclose(f);
  f=out(dir,"dataset_pathways.csv",err,cap);if(!f)return 0;fprintf(f,"route_index,path_group,option_id,must_complete,ordering,validation_status\n");for(size_t i=0;i<d->pathway_count;i++){const DS_Pathway*p=&d->pathways[i];fprintf(f,"%d,",p->policy_index);cell(f,p->path_group,0);cell(f,p->option_id,0);cell(f,p->must_complete,0);cell(f,p->ordering,0);cell(f,p->status,1);}fclose(f);
  f=out(dir,"dataset_additional_rules.csv",err,cap);if(!f)return 0;fprintf(f,"route_index,rule_id,rule_value,validation\n");for(size_t i=0;i<d->additional_rule_count;i++){const DS_AdditionalRule*p=&d->additional_rules[i];fprintf(f,"%d,",p->policy_index);cell(f,p->rule_id,0);cell(f,p->rule_value,0);cell(f,p->validation,1);}fclose(f);

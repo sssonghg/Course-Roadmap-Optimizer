@@ -1,0 +1,2 @@
+student_id,entry_year,current_grade,transferred_to_computer_ai,program_type,major_scope,remaining_major_credits,module_priority_ids,plan_start_year,plan_start_term,plan_semester_count,max_major_credits_per_term,pathway_option
+RESEARCH_FAKE,2025,3,not_applicable,general,single_major,15,7;9;10,2030,1,4,18,A

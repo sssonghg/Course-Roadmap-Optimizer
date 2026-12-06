@@ -63,13 +63,14 @@ int main(void){
  write_profile("build/test_profile.csv","3;7;9;10","grto",2025,5);
  assert(ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err));
  assert(parsed.module_priority_count==4&&parsed.module_priority[0]==3&&parsed.current_grade==5&&parsed.remaining_major_half==48);
- assert(!strcmp(parsed.metric_priority,"GRTO"));
+ assert(!strcmp(parsed.metric_priority,"RGTO"));
  write_profile("build/test_profile.csv","7","RGTO",2026,3);
  assert(ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err)&&parsed.module_priority_count==1);
  write_profile("build/test_profile.csv","7;7","RGTO",2025,3);
  assert(!ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err));
  write_profile("build/test_profile.csv","7;9","RRTO",2025,3);
- assert(!ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err));
+ assert(ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err));
+ assert(!strcmp(parsed.metric_priority,"RGTO")); /* legacy user field cannot override policy */
  write_profile("build/test_profile.csv","7;9","RGTO",2024,3);
  assert(!ds_load_profile("build/test_profile.csv",&parsed,err,sizeof err));
  DS_Context c;context(&d,&c,2025,3,24,"7;9;10");
@@ -161,7 +162,7 @@ int main(void){
  puts("[PASS] route B 2025/26: user-confirmed 1-credit DAI group, both term types, correct hard/score handling");
  puts("[PASS] passed 1-credit DAI alias fulfills B; duplicate blocked; non-1-credit DAI rejected");
  puts("[PASS] PDF 25/26 general, 43 groups; 7 individual and 36 mapped module courses per cohort");
- puts("[PASS] flexible module count, RGTO user input, over-grade 5 and remaining credits");
+ puts("[PASS] flexible module count, system RGTO policy, over-grade 5 and remaining credits");
  puts("[PASS] 2025/26 sections H9, mandatory courses/route A, module filtering, 18-credit cap");
  puts("[PASS] R vector, G graph closure, T MAE, O normalized sections, excess-first comparator");
  lex_free(&m);ds_free(&d);return 0;

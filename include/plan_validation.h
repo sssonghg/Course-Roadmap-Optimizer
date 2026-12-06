@@ -19,14 +19,17 @@ PlanHardStatus plan_validate_hard(const DS_Dataset *d,const DS_Context *c,const 
 int plan_course_allowed(const DS_Dataset *d,const DS_Context *c,const LexData *m,int course_index);
 typedef struct {
  int candidate_half,semester_capacity_half,shortfall_half;
- int missing_mandatory_count,unverified_research;
- int obviously_infeasible;char explanation[256];
+ int missing_mandatory_count,unverified_research,unknown_credit_count;
+ int obviously_infeasible;char explanation[256],suggestion[256];
 } PlanPrecheck;
 void plan_precheck(const DS_Dataset *d,const DS_Context *c,const LexData *m,PlanPrecheck *out);
 void plan_print_precheck(const PlanPrecheck *out);
+/* Best-effort display only; never certified as a final solution. */
+void plan_make_provisional(const DS_Dataset*,const DS_Context*,const LexData*,DS_Plan*);
+void plan_print_choices(const DS_Dataset*,const DS_Context*,const DS_Plan*);
 const char *plan_hard_status_name(PlanHardStatus status);
 void plan_print_hard(const PlanHardCheck *check);
-/* Feasibility then minimum extra credits then user-specified RGTO. 2=blocked. */
+/* Feasibility then minimum extra credits then system/research RGTO. 2=blocked. */
 int plan_compare_valid(const PlanHardCheck *a_hard,const LexScore *a,
                        const PlanHardCheck *b_hard,const LexScore *b,
                        const char *metric_priority);
