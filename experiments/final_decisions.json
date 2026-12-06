@@ -1,0 +1,78 @@
+{
+  "status": "final",
+  "decision_date": "2026-12-07",
+  "authorization": "User delegated all project decisions supported by the experiments.",
+  "scope": "Current PDF project and measured corpus; no universal educational or algorithmic superiority claim.",
+  "metric_priority": {
+    "value": "RGTO",
+    "basis": "Six-order sensitivity analysis confirms trade-offs rather than a unique best order. Retain the preregistered educational policy: R first, sequencing G before timing T, opportunity O last.",
+    "evidence_type": "project policy supported by observed trade-offs"
+  },
+  "G": {
+    "value": "Applicable selected/completed course-pair compliance; zero pairs gives 0. Completed-to-new relations count. Omitted predecessors are reported separately, not silently added to the denominator.",
+    "basis": "Keep the tested PDF-compatible objective and expose the observed omission bias. Alternative rescoring does not establish superiority of a changed optimization objective.",
+    "evidence_type": "tested definition with measured limitation"
+  },
+  "O": {
+    "value": "Mean per-course maximum-normalized 2025/26 term section counts across all scored new courses, including single-term courses; research group excluded.",
+    "basis": "Retain tested PDF definition; report single-term bias and both-term-only diagnostic without claiming the latter is a better optimized objective.",
+    "evidence_type": "tested definition with measured limitation"
+  },
+  "experiment": {
+    "timeout_seconds": 3,
+    "performance_repetitions": 3,
+    "summary": "Median completed solve-only CPU and monotonic wall time; report whole-process peak RSS separately from reserved memory.",
+    "censoring": "Timeout/resource limit is unresolved, never infeasibility and never a completed timing sample.",
+    "basis": "Freeze the actual reproducible measured budget. Three repeats reduce timing noise; they do not establish population averages or statistical significance."
+  },
+  "algorithm_conclusions": {
+    "fast_response": "Greedy is the speed-oriented option in the measured corpus, without optimality or feasibility-discovery guarantees.",
+    "exact_comparison": "DP is the recommended exact solver within the measured completed cases; backtracking supplies an alternative exact search with smaller search-storage requirements.",
+    "large_entry": "For n=42 under RGTO: Greedy returned a valid plan; DP hit its resource limit; backtracking exceeded 3 seconds. No optimality claim for that large plan.",
+    "automatic_solver_switching": "Not introduced; the project continues comparing all three implementations."
+  },
+  "correctness": {
+    "primary_exact_oracle_comparisons": 216,
+    "seeded_regression_exact_comparisons": 288,
+    "primary_exact_disagreements": 0,
+    "qualification": "Finite small-instance differential checks, sharing the common final scorer/checker; not a proof for all inputs."
+  },
+  "evidence": {
+    "greedy": {
+      "verified_feasible_case_orders": 84,
+      "optimal_score_matches": 82,
+      "demo_cpu_ms_median": 0.101
+    },
+    "dp": {
+      "verified_feasible_case_orders": 84,
+      "optimal_score_matches": 84,
+      "demo_cpu_ms_median": 4.252
+    },
+    "backtracking": {
+      "verified_feasible_case_orders": 84,
+      "optimal_score_matches": 84,
+      "demo_cpu_ms_median": 336.495
+    }
+  },
+  "input_size": {
+    "N": "All source courses",
+    "n": "Uncompleted mandatory and selected-module candidate courses whose inclusion and semester must be decided",
+    "s": "Planning semesters",
+    "k": "Selected courses"
+  },
+  "complexity_reporting": "Use explicit assumptions for conditional Theta and upper bounds. No single average-input Theta without an input probability distribution; repeated-run medians are not average-case complexity.",
+  "remaining_policy_decisions": [],
+  "remaining_limitations": [
+    "Exact optimization of the full-entry case is unconfirmed at the recorded limits.",
+    "G/O alternatives were rescored post hoc, not used for reoptimization.",
+    "Future offerings, actual registration and whole-university graduation certification are outside scope."
+  ],
+  "sources": [
+    "experiments/protocol.json",
+    "generated/research/analysis.json",
+    "generated/research/metric_audit.json",
+    "generated/research/results.jsonl",
+    "generated/research/manifest.json",
+    "tests/test_research.py"
+  ]
+}
