@@ -35,6 +35,13 @@ int main(void){
  assert(result.G_known&&result.T_known&&result.O_known);
  memset(c.already_completed,0,d.course_count);
  int a=ds_find_course(&d,"CSC2001"),b=ds_find_course(&d,"CSC2007"),z=ds_find_course(&d,"CSC2008");
+ /* Synthetic opening regression: the real mandatory catalog opens in both terms.
+    Do not mislabel a historically feasible capstone case as infeasible. */
+ DS_Profile saved_profile=c.profile;unsigned char saved_opening=m.offering_mask[a];
+ c.profile.start_term=2;c.profile.semester_count=1;m.offering_mask[a]=1;
+ PlanPrecheck synthetic_pre;plan_precheck(&d,&c,&m,&synthetic_pre);
+ assert(synthetic_pre.obviously_infeasible&&synthetic_pre.missing_mandatory_count>0);
+ c.profile=saved_profile;m.offering_mask[a]=saved_opening;
  memset(m.reach,0,2*d.course_count*d.course_count);
  m.reach[(size_t)a*d.course_count+b]=1;
  m.reach[(size_t)b*d.course_count+z]=1;
@@ -64,6 +71,6 @@ int main(void){
  score(&d,&c,&m,&chain,&result);assert(fabs(result.O-.4)<1e-12&&fabs(result.T-.5)<1e-12);
  c.profile.current_grade=5;score(&d,&c,&m,&chain,&result);assert(fabs(result.T-4.5)<1e-12);
  lex_free(&m);ds_free_context(&c);ds_free(&d);
- puts("[PASS] H6/H7/zero-goal; hand-computed G/T/O; completed relations and empty plan");
+ puts("[PASS] H6/H7/zero-goal/synthetic mandatory opening; hand-computed G/T/O; completed relations and empty plan");
  return 0;
 }
