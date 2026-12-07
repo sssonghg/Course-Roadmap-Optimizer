@@ -26,10 +26,13 @@
     "basis": "Freeze the actual reproducible measured budget. Three repeats reduce timing noise; they do not establish population averages or statistical significance."
   },
   "algorithm_conclusions": {
-    "fast_response": "Greedy is the speed-oriented option in the measured corpus, without optimality or feasibility-discovery guarantees.",
-    "exact_comparison": "DP is the recommended exact solver within the measured completed cases; backtracking supplies an alternative exact search with smaller search-storage requirements.",
-    "large_entry": "For n=42 under RGTO: Greedy returned a valid plan; DP hit its resource limit; backtracking exceeded 3 seconds. No optimality claim for that large plan.",
-    "automatic_solver_switching": "Not introduced; the project continues comparing all three implementations."
+    "purpose": "Compare conditional behavior; do not select or recommend one overall winning algorithm.",
+    "small_input_observation": "For n=3, s=4, goal=6, Backtracking used 0.062ms median CPU versus DP 1.098ms. DP initialized fixed state/hash storage despite only 7 peak states.",
+    "larger_candidate_observation": "In the measured n=14/24/36 cases (s=4, goal=6), DP had lower CPU medians than Backtracking; n=36 was 3.754ms versus 11.899ms. This is not a universal crossover threshold.",
+    "possible_causes": "Fixed DP preparation cost is consistent with small-instance overhead; state merging and increasing Backtracking visits are consistent with the reversal. Per-component profiling was not performed, so causal attribution remains a hypothesis.",
+    "quality_observation": "Of 84 case-order conditions with an exact feasible reference, Greedy matched 82 and DP/Backtracking each matched 84. This evaluates output quality separately from speed.",
+    "large_entry": "At n=42, s=8, goal=60, Greedy returned a valid plan, DP reached its resource limit, and Backtracking exceeded 3 seconds. Optimality is unconfirmed for this large plan.",
+    "no_automatic_selection": "All three implementations remain separately evaluated. No winner, default solver or automatic switching is introduced."
   },
   "correctness": {
     "primary_exact_oracle_comparisons": 216,

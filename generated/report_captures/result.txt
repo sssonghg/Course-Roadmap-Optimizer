@@ -1,0 +1,59 @@
+DP 탐색: 전이 수=51106, 최대 보관 상태 수=2208, 상태·해시 배열 최대 예약량=100663296바이트
+student=FAKE_2025_001 cohort=2025 grade=3 modules=3 remaining=24.0 credits/term=18.0
+R: selected official/project module NEW credits in priority order (no NCS, larger is better).
+G: direct+transitive advisory sequencing COMPLIANCE RATIO (larger is better).
+T: mean ABSOLUTE semester distance from curriculum chart (smaller is better).
+O: mean per-course normalized 2025/2026 SECTION COUNT by term (larger is better).
+MODULE CHOICES (3): 7:인공지능 > 9:시스템소프트웨어 > 10:컴퓨터보안
+SYSTEM RGTO ORDER: RGTO. Hard constraints -> minimum excess credits -> this order.
+PRECHECK: available candidate credits<=45.0 / term capacity<=72.0 / shortfall at least 0.0; NOT_PROVEN_INFEASIBLE
+  Passing precheck does NOT prove that a full semester-assigned solution exists.
+Greedy: status=0, plan choices=8
+  2027-1: CSC2011 컴퓨터구성 (3.0 credits)
+  2027-1: CSC2001 기초프로그래밍 (3.0 credits)
+  2027-1: CSC2008 알고리즘 (3.0 credits)
+  2027-2: CSC2007 자료구조 (3.0 credits)
+  2028-1: CSC4018 종합설계1 (3.0 credits)
+  2028-1: CSC4022 머신러닝 (3.0 credits)
+  2028-2: CSC4019 종합설계2 (3.0 credits)
+  2028-2: CSC4023 딥러닝입문 (3.0 credits)
+HARD PASS: new credits=24.0 / remaining=24.0, excess=0.0, fail=0, unknown=0, term=0, selection=0, offering=0
+  R selected module credits: 6.0 0.0 0.0
+  G = 1.0000 (3/3 direct+transitive applicable pairs)
+  T = 1.250 mean abs semesters (8/8 courses)
+  O = 0.8510 mean normalized sections (8/8 courses)
+  VALID PLAN: available for lexicographic comparison
+DP: status=0, plan choices=8
+  2027-1: CSC2001 기초프로그래밍 (3.0 credits)
+  2027-1: CSC2008 알고리즘 (3.0 credits)
+  2027-1: CSC2011 컴퓨터구성 (3.0 credits)
+  2027-2: CSC2007 자료구조 (3.0 credits)
+  2028-1: CSC4022 머신러닝 (3.0 credits)
+  2028-1: CSC4018 종합설계1 (3.0 credits)
+  2028-2: CSC4023 딥러닝입문 (3.0 credits)
+  2028-2: CSC4019 종합설계2 (3.0 credits)
+HARD PASS: new credits=24.0 / remaining=24.0, excess=0.0, fail=0, unknown=0, term=0, selection=0, offering=0
+  R selected module credits: 6.0 0.0 0.0
+  G = 1.0000 (3/3 direct+transitive applicable pairs)
+  T = 1.250 mean abs semesters (8/8 courses)
+  O = 0.8510 mean normalized sections (8/8 courses)
+  VALID PLAN: available for lexicographic comparison
+Backtracking: status=0, plan choices=8
+  2027-1: CSC2001 기초프로그래밍 (3.0 credits)
+  2027-1: CSC2008 알고리즘 (3.0 credits)
+  2027-1: CSC2011 컴퓨터구성 (3.0 credits)
+  2027-2: CSC2007 자료구조 (3.0 credits)
+  2028-1: CSC4018 종합설계1 (3.0 credits)
+  2028-1: CSC4022 머신러닝 (3.0 credits)
+  2028-2: CSC4019 종합설계2 (3.0 credits)
+  2028-2: CSC4023 딥러닝입문 (3.0 credits)
+HARD PASS: new credits=24.0 / remaining=24.0, excess=0.0, fail=0, unknown=0, term=0, selection=0, offering=0
+  R selected module credits: 6.0 0.0 0.0
+  G = 1.0000 (3/3 direct+transitive applicable pairs)
+  T = 1.250 mean abs semesters (8/8 courses)
+  O = 0.8510 mean normalized sections (8/8 courses)
+  VALID PLAN: available for lexicographic comparison
+COMPARE Greedy vs DP: TIE
+COMPARE Greedy vs Backtracking: TIE
+COMPARE DP vs Backtracking: TIE
+NOTE: academic graduation check scope=MAJOR_ONLY; institutional certification not provided.
